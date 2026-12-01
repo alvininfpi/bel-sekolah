@@ -37,7 +37,6 @@ Satu file `.exe` kecil, tanpa instalasi, tanpa library tambahan, dan tanpa aplik
 - Posisi isi bergeser pelan agar layar tidak terbakar (burn-in). Bel tetap berbunyi saat screensaver tampil.
 
 **Lain-lain**
-- Posisi dan ukuran jendela diingat.
 - Ekspor/impor jadwal (file JSON) dan cadangan otomatis.
 - Riwayat bel dan kejadian penting (`log.txt`).
 
@@ -92,7 +91,7 @@ Penundaan jadwal diterapkan di atas hasil urutan di atas. Bel manual dan jeda be
 - Matikan Sleep/Hibernate di pengaturan Power.
 - Bila memakai auto shutdown, atur "Power On by RTC/Alarm" di BIOS agar komputer menyala sendiri pagi hari (tergantung perangkat).
 - Periksa volume Windows dan speaker fisik. Saat sesi remote dengan *privacy mode* (misalnya AnyDesk), audio komputer bisa dibisukan oleh aplikasi remote tersebut.
-- Format WAV paling ringan untuk komputer lemot.
+- Format WAV paling ringan untuk komputer low end.
 - Simpan file suara di folder yang pendek, misalnya `C:\BelSekolah\Suara`. Jalur yang terlalu panjang (lebih dari 260 karakter) bisa membuat dialog pemilih file Windows gagal membuka file.
 
 ## Data dan cadangan
